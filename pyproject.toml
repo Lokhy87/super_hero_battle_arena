@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "superhero-battle-arena"
+version = "2.0.0"
+description = "Machine learning application that predicts battles between Marvel and DC superheroes."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+
+authors = [
+    { name = "Alberto" }
+]
+
+keywords = [
+    "machine-learning",
+    "web-scraping",
+    "selenium",
+    "superheroes",
+    "data-science"
+]
+
+# Añadiremos las dependencias cuando las vayamos necesitando.
+dependencies = [
+    "selenium>=4.35.0",
+    "beautifulsoup4>=4.13.0"
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -30,3 +30,6 @@ Thumbs.db
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Metadatos de setuptools
+*.egg-info/
